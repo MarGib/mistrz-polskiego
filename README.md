@@ -1,43 +1,40 @@
-# 📚 Mistrz Polskiego
+# Mistrz Polskiego
 
-Trener gramatyki i ortografii języka polskiego dla klas 4–8. Siostrzana aplikacja [Mistrza Tabliczki](https://github.com/MarGib/Mistrz-Tabliczki---Konkursowy-trener-mno-enia-i-dzielenia): ścieżka z kropkami i gry.
+A Polish grammar and spelling trainer for grades 4–8. The main exercise is marking words in real sentences instead of memorising definitions. The app is in Polish.
 
-Główne zadanie to **zaznaczanie słów w prawdziwym zdaniu**, a nie wkuwanie definicji.
+**Aplikacja / Live app:** https://margib.github.io/mistrz-polskiego/
+
+![A lesson about nouns in Mistrz Polskiego](docs/screenshot.png)
+
+*Trener gramatyki i ortografii dla klas 4–8. Główne zadanie to zaznaczanie słów w prawdziwym zdaniu, a nie wkuwanie definicji. Siostrzana aplikacja [Mistrza Tabliczki](https://github.com/MarGib/Mistrz-Tabliczki---Konkursowy-trener-mno-enia-i-dzielenia).*
 
 ## Zakres
 
-- **Części mowy:** rzeczownik, czasownik, przymiotnik, liczebnik, zaimek, przyimek, przysłówek, spójnik, wykrzyknik, partykuła, imiesłów.
-- **Części zdania:** podmiot, orzeczenie, przydawka, dopełnienie, okolicznik, wykres zdania.
-- **Ortografia:** ó/u, rz/ż, ch/h, pisownia „nie”, wielka litera, ą/ę.
+| Dział | Dostępne | Planowane |
+| --- | --- | --- |
+| Części mowy | rzeczownik, czasownik, przymiotnik, liczebnik, przysłówek, zaimek, przyimek | spójnik, wykrzyknik, partykuła, imiesłów |
+| Części zdania | | podmiot, orzeczenie, przydawka, dopełnienie, okolicznik, wykres zdania |
+| Ortografia | ó/u, rz/ż | ch/h, pisownia „nie”, wielka litera, ą/ę |
 
-## Pierwsza wersja
+Trzy typy zadań: zaznacz w zdaniu, wybór i luka.
 
-Moduły 1–3 (rzeczownik, czasownik, przymiotnik → liczebnik, przysłówek → zaimek, przyimek) oraz ó/u i rz/ż. Trzy typy zadań: zaznacz w zdaniu, wybór, luka. Bank zdań w pliku.
+## Prywatność
 
-**Wszystko działa na telefonie użytkownika:**
+- Bez kont i bez zewnętrznej bazy danych.
+- Postęp jest zapisany tylko w pamięci urządzenia.
+- Po pierwszym otwarciu aplikacja działa offline.
 
-- bez zewnętrznej bazy danych i bez kont,
-- postęp zapisany tylko w pamięci urządzenia,
-- bez porównywania wyników z innymi i bez grup,
-- działa offline po pierwszym otwarciu.
+## Run locally
 
-Funkcje społeczne (grupy, ranking, wspólne konto z Tabliczką) mogą przyjść później, ale nie w pierwszej wersji.
-
-## Stan
-
-🌱 Szkielet (listopad 2026): ścieżka z kropkami, zadanie „zaznacz w zdaniu” (moduły 1–3), luka ó/u i rz/ż, wyniki na urządzeniu, tryb offline.
-
-Aplikacja: https://margib.github.io/mistrz-polskiego/ (na telefonie: „Dodaj do ekranu początkowego”).
-
-## Uruchomienie
+Built with React, TypeScript, Vite and Tailwind CSS. Requires Node.js.
 
 ```bash
 npm install
-npm run dev      # praca nad kodem
-npm run check    # typy i testy
-npm run build    # wersja do publikacji
+npm run dev      # development server
+npm run check    # type check and tests
+npm run build    # production build
 ```
 
-## Licencja
+## License
 
 [MIT](LICENSE)
